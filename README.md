@@ -24,4 +24,8 @@
 
 ## codigo
 
-- <img width="382" height="326" alt="image" src="https://github.com/user-attachments/assets/e3399a9e-ce6d-4d69-badf-858c03922d75" />
+<img width="382" height="326" alt="image" src="https://github.com/user-attachments/assets/e3399a9e-ce6d-4d69-badf-858c03922d75" />
+
+## suma de los primeros numeros
+
+<img width="310" height="319" alt="image" src="https://github.com/user-attachments/assets/04aa6ba5-e80a-4142-9f1b-8d9319ef884f" />
